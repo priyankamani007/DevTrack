@@ -1,0 +1,46 @@
+# Environment files (keep shareable templates)
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.example.*
+
+# Dependencies and generated output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+**/coverage/
+**/.vite/
+
+# Local package credentials and private keys
+**/.npmrc
+!**/.npmrc.example
+!**/.npmrc.example.*
+**/*credentials*.json
+**/*service-account*.json
+**/secrets.*
+**/*.secret
+**/*.secrets
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Client-specific logs and editor files (formerly in client/.gitignore)
+client/**/logs/
+client/**/*.log
+client/**/npm-debug.log*
+client/**/yarn-debug.log*
+client/**/yarn-error.log*
+client/**/pnpm-debug.log*
+client/**/lerna-debug.log*
+client/**/*.local
+client/.vscode/*
+!client/.vscode/extensions.json
+client/**/.idea
+client/**/.DS_Store
+client/**/*.suo
+client/**/*.ntvs*
+client/**/*.njsproj
+client/**/*.sln
+client/**/*.sw?
